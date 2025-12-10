@@ -1,17 +1,15 @@
 import tailwindcss from "@tailwindcss/vite";
 
-// https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   devtools: { enabled: false },
   css: ["~/assets/css/main.css"],
   vite: { plugins: [tailwindcss()] },
   modules: ["@nuxt/image", "nuxt-auth-utils"],
-  nitro: {
-    preset: "vercel",
-  },
-  image: {
-    provider: "none",
-  },
-});
 
+  nitro: {
+    preset: "netlify",
+  },
+
+  image: { provider: "none" },
+});
